@@ -231,38 +231,6 @@ Project-Alchemy/
 
 ---
 
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Node.js
-- npm
-- Supabase project and configuration
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/YashVinodRaghuvanshi/Project-Alchemy.git
-```
-
-Navigate into the repository:
-
-```bash
-cd Project-Alchemy
-```
-
-Open the relevant project folder in your development environment and follow its setup instructions.
-
-### Configuration
-
-Project Alchemy uses Supabase for cloud persistence.
-
-Configure the required Supabase project settings and credentials in the appropriate environment configuration before running the application.
-
-**Never commit private API keys, access tokens, or other secrets to source control.**
-
----
-
 ## 🔮 Vision
 
 We believe that powerful document preparation tools shouldn't be limited to people who know complicated markup languages.
