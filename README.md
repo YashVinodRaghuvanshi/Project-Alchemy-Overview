@@ -28,6 +28,52 @@ Whether you're a student preparing an academic assignment, a researcher writing 
 
 ---
 
+## 🖼️ Application Screenshots
+
+Explore the Project Alchemy interface and its major features through the screenshots below.
+
+### 1. Homepage & Workspace
+
+The homepage and document workspace where users can organize and access their documents.
+
+![Project Alchemy Homepage](./Homepage.jpg)
+
+![Project Alchemy Grid View](./Homepage%20-%20grid%20view.jpg)
+
+### 2. Document Creation & Editing
+
+Create new documents and work with content through the visual document editor.
+
+![Project Alchemy New Page](./new%20page.jpg)
+
+![Project Alchemy Project Screen](./Project%20Screen.jpg)
+
+### 3. Document Preview & LaTeX Generation
+
+Preview the generated document and inspect the LaTeX output produced by the editor.
+
+![Project Alchemy Document Preview](./Preview.jpg)
+
+![Project Alchemy LaTeX Code Preview](./Preview%20LaTex%20Code.jpg)
+
+### 4. Sharing & Collaboration
+
+View documents through shared links and access their previews.
+
+![Project Alchemy Shared Link Preview](./Share%20Link%20View%20Preview.jpg)
+
+![Project Alchemy Shared Link View](./Shared%20Link%20View.jpg)
+
+### 5. Offline Experience
+
+Project Alchemy supports an offline-aware workflow, helping users continue working when internet connectivity is unavailable.
+
+![Project Alchemy Offline Handling](./Offline%20Handling.jpg)
+
+---
+
+*These screenshots showcase the actual Project Alchemy application and its user interface.*
+
 ## 🎯 The Problem
 
 LaTeX is a powerful document preparation system, but it can be intimidating for people who are unfamiliar with its syntax.
